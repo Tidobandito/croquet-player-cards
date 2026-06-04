@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Tool output
+cards/
+out/
+config.yaml          # personal copies of the style file
+*.png                # generated cards (keep examples/ explicitly if you want)
+!examples/*.png

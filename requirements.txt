@@ -1,0 +1,5 @@
+# Core dependency. Everything else (WCF lookup, CSV reading) is standard library.
+Pillow>=10.1
+
+# Optional: only needed if you use a YAML style file (--config).
+# PyYAML>=5.1

@@ -1,0 +1,13 @@
+# Club style for croquet-player-cards.
+# Copy this to config.yaml and edit. Pass it with:  croquet-cards roster players.csv --config config.yaml
+#
+# Every value is optional — anything you leave out uses the built-in default.
+
+club: "Birmingham Croquet Club"   # shown on the banner
+
+primary: "#E85D3A"                # banner color (hex)
+secondary: "#2A3550"              # footer + photo frame color (hex)
+
+logo: ""                          # optional path to a logo PNG for the corner badge
+                                  # leave blank to use the default "+" badge
+show_badge: true                  # set false to hide the corner badge entirely

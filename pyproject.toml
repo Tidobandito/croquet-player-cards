@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "croquet-player-cards"
+version = "1.0.0"
+description = "Baseball-card style player cards for croquet tournaments — pure Pillow, no cloud."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Birmingham Croquet Club" }]
+keywords = ["croquet", "tournament", "player-cards", "pillow"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "Pillow>=10.1",   # 10.1 added the scalable default font used as a fallback
+]
+
+[project.optional-dependencies]
+# Reading a YAML style file. Not needed if you pass --club/--primary/--secondary.
+config = ["PyYAML>=5.1"]
+# Running the test suite.
+dev = ["pytest>=7.0", "PyYAML>=5.1"]
+
+[project.scripts]
+croquet-cards = "croquet_cards.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["croquet_cards*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
